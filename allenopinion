@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opinion About Corrupt Politicians</title>
+  <link rel="stylesheet" href="ouropinion.css">
+</head>
+
+<body>
+
+  <div class="container">
+ <nav>
+      <a href="flood.html">Home</a> |
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <header>
+      <h1>OUR OPINION ABOUT FLOOD CONTROL PROJECT ISSUES</h1>
+    </header>
+
+    <section class="main-content">
+
+      <article>
+        <img src="ANGRY.png" alt="ANGRY"
+        style="width: 100%; max-width: 200px; border: 1px solid #ccc; border-radius: 5px; margin-bottom: 20px;">
+        <p>
+            <ul>
+                <li>As a citizen and as a student, I believe the ongoing issue about flood control projects in the Philippines is something that deeply affects all of us. Flooding has always been a serious problem in our country, but in recent years, the situation has become even worse. During the past typhoons, we saw how fast the water rose, how many communities were submerged, and how thousands of families struggled because the flood control systems were not strong enough to protect them.</li>
+            </ul>
+        </p>
+
+      </article>
+
+      <aside class="sidebar">
+        <img src="cherifer.png" alt="Flood Control Issue"
+        style="width: 75%; border: 1px solid #ccc; border-radius: 5px;">
+      </aside>
+
+    </section>
+
+  </div>
+
+  <footer>
+    <p> © 2025 Flood Control Awareness PH. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

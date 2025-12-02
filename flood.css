@@ -1,0 +1,224 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f4f4f4;
+}
+
+header {
+    position: relative;
+    background-image: url('floodedcity.webp');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 140px 20px 60px;
+    text-align: center;
+}
+
+header nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;
+    padding: 12px 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 18px;
+}
+
+header nav ul {
+    margin-right: 20px;
+}
+
+header nav li {
+    margin: 0;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    transition: background 0.18s ease, color 0.18s ease;
+    font-weight: 600;
+}
+
+header nav a:hover,
+header nav a:focus {
+    background: rgba(255, 255, 255, 0.08);
+    outline: none;
+}
+
+header h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+header p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.buttons .btn {
+    background-color: #0056b3;
+    color: white;
+    padding: 10px 20px;
+    margin: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+}
+
+.buttons .btn:hover {
+    background-color: #003d80;
+}
+
+#features {
+    display: flex;
+    justify-content: space-around;
+    margin: 50px 20px;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin: 20px;
+}
+
+.content {
+    flex: 1 1 0;
+}
+
+.sidebar {
+    width: 300px;
+    background: #fff;
+    padding: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    border-radius: 6px;
+    height: fit-content;
+    position: sticky;
+    top: 84px; 
+}
+
+.sidebar .widget h3 {
+    margin-top: 0;
+}
+
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        margin: 10px;
+    }
+
+    .sidebar {
+        width: 100%;
+        position: static;
+        top: auto;
+        margin-top: 20px;
+    }
+
+    #features {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .feature {
+        width: 100%;
+    }
+}
+
+.feature {
+    width: 30%;
+    text-align: center;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.feature img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.feature h2 {
+    font-size: 1.5em;
+    margin-top: 20px;
+}
+
+.feature p {
+    font-size: 1em;
+    margin-top: 10px;
+}
+
+.feature a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #0056b3;
+}
+
+.feature a:hover {
+    color: #003d80;
+}
+
+footer {
+    background-color: #2a2a2a;
+    color: white;
+    padding: 40px 20px;
+}
+
+footer .footer-content {
+    display: flex;
+    justify-content: space-around;
+}
+
+footer section {
+    width: 30%;
+}
+
+footer h2 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 1em;
+}
+
+footer .related-pictures {
+    margin-top: 40px;
+    text-align: center;
+}
+
+footer .pictures img {
+    width: 30%;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+footer .pictures img:hover {
+    opacity: 0.8;
+}
+
+/* 📌 ADD ONLY: LOGO STYLING */
+header nav .logo {
+    width: 60px;
+    height: auto;
+    border-radius: 6px;
+    position: absolute;
+    left: 20px;
+    top: 8px;
+}
